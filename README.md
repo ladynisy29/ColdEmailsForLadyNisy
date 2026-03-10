@@ -11,6 +11,9 @@ AI-powered web app that generates personalized cold emails based on your sender 
 - Copy-to-clipboard from the UI
 - Simple Express backend + static frontend
 
+  <img width="1313" height="682" alt="image" src="https://github.com/user-attachments/assets/6fe84a9d-968d-4ba8-b2fa-ff39d9f66b62" />
+
+
 ## Quick Start
 
 1. Install dependencies:
