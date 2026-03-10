@@ -1,0 +1,275 @@
+:root {
+  --bg: #0f0f0f;
+  --ink: #ffffff;
+  --ink-soft: #b0b0b0;
+  --panel: rgba(20, 20, 20, 0.85);
+  --line: rgba(255, 105, 180, 0.4);
+  --brand: #ff1493;
+  --brand-strong: #ff69b4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Space Grotesk", sans-serif;
+  background:
+    radial-gradient(circle at 12% 18%, #ff1493 0%, transparent 38%),
+    radial-gradient(circle at 85% 10%, #c71585 0%, transparent 35%),
+    linear-gradient(170deg, #1a0a1a 0%, #0f0f0f 45%, #000000 100%);
+}
+
+.bg-shape {
+  position: fixed;
+  z-index: -1;
+  border-radius: 999px;
+  filter: blur(56px);
+  opacity: 0.35;
+}
+
+.shape-a {
+  width: 360px;
+  height: 360px;
+  background: #ff1493;
+  top: -80px;
+  right: -120px;
+}
+
+.shape-b {
+  width: 420px;
+  height: 420px;
+  background: #c71585;
+  left: -140px;
+  bottom: -140px;
+}
+
+.app-shell {
+  width: min(1180px, 92vw);
+  margin: 2.2rem auto 3rem;
+}
+
+.hero {
+  margin-bottom: 1.4rem;
+  animation: rise 650ms ease-out both;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  background: rgba(255, 20, 147, 0.15);
+}
+
+h1 {
+  margin: 0.6rem 0 0.4rem;
+  font-size: clamp(1.7rem, 5vw, 3rem);
+  line-height: 1.05;
+}
+
+.hero p {
+  margin: 0;
+  max-width: 760px;
+  color: var(--ink-soft);
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1.12fr 0.88fr;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1rem;
+  background: var(--panel);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 14px 34px rgba(57, 63, 80, 0.14);
+  animation: rise 650ms ease-out both;
+}
+
+.panel h2 {
+  margin-top: 0;
+  margin-bottom: 0.9rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.8rem;
+  font-size: 0.92rem;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  padding: 0.62rem 0.68rem;
+  background: rgba(30, 30, 30, 0.9);
+  color: var(--ink);
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid rgba(255, 20, 147, 0.4);
+  border-color: rgba(255, 20, 147, 0.7);
+}
+
+.row-2 {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 0.75rem 0.92rem;
+  cursor: pointer;
+}
+
+#generate-btn {
+  width: 100%;
+  background: linear-gradient(130deg, var(--brand) 0%, #f28a3d 100%);
+  color: #fff;
+  font-weight: 700;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+
+#generate-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+}
+
+.output-panel {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 530px;
+}
+
+.output-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.7rem;
+}
+
+.output-list {
+  display: grid;
+  gap: 0.7rem;
+  overflow: auto;
+  padding-right: 0.2rem;
+}
+
+.empty-state {
+  margin: 0;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(30, 30, 30, 0.7);
+  color: var(--ink-soft);
+}
+
+.email-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(30, 30, 30, 0.75);
+}
+
+.email-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 0.8rem 0;
+}
+
+.email-card-header h3 {
+  margin: 0;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+}
+
+.variant-copy-btn {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(255, 20, 147, 0.15);
+  color: #ff1493;
+  padding: 0.38rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+pre {
+  margin: 0.55rem 0.8rem 0.8rem;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(20, 20, 20, 0.8);
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: "IBM Plex Serif", serif;
+  line-height: 1.6;
+  overflow: auto;
+}
+
+#status {
+  margin: 0.7rem 0 0;
+  color: var(--ink-soft);
+  min-height: 1.4em;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .output-panel {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    width: min(1180px, 95vw);
+    margin-top: 1rem;
+  }
+
+  .row-2 {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
